@@ -4,7 +4,6 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Users 
 * Users can sign up for a new account as well as login and log out 
-
  * `POST /api/login`
  * `POST /api/signup`
  * `POST /api/logout`
