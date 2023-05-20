@@ -22,3 +22,8 @@ This web app uses the following API routes to dynamically update the page to cre
   * `POST /api/events`
   * `PUT /api/events/:id`
   * `DELETE /api/events/:id`
+
+## Search
+* A logged in user can search for other users by name and calendar events by date
+  * `GET /api/search/users/:name`
+  * `GET /api/search/events/:date`
