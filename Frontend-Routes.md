@@ -44,11 +44,15 @@ This displays a list of groups that the user belongs to
 
 ## `/groups/:id`
 
+### Group Detail Page
+
 This displays the group details and the group calendar
 
 * `GET /groups/:id`
 
 ## `/groups/new`
+
+### New Group Form Page
 
 This displays a new group form
 
@@ -56,11 +60,15 @@ This displays a new group form
 
 ## `/groups/:id/edit`
 
+### Edit Group Form Page
+
 This displays a group form prefilled with 
 
 *`PUT /groups/:id`
 
 ## `/event/:id`
+
+### Event Details Page
 
 This displays the details of a calendar event
 
@@ -69,16 +77,22 @@ This displays the details of a calendar event
 
 ## `/event/new`
 
+### New Event Form Page
+
 This displays a new event form
 
 * `POST /events
 
 ## `/event/:id/edit`
 
+### Edit Event Form Page
+
 This displays a prefilled event form
 
 * `PUT /events/:id`
 
 ## `/chat`
+
+### Chat Room Page
 
 This displays the group chat room
