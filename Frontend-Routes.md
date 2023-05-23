@@ -73,7 +73,7 @@ This displays a group form prefilled with
 This displays the details of a calendar event
 
 * `GET /events/:id`
-* `DELETE /events/:id
+* `DELETE /events/:id`
 
 ## `/event/new`
 
@@ -81,7 +81,7 @@ This displays the details of a calendar event
 
 This displays a new event form
 
-* `POST /events
+* `POST /events`
 
 ## `/event/:id/edit`
 
