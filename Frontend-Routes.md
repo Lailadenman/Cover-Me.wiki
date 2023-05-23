@@ -52,18 +52,33 @@ This displays the group details and the group calendar
 
 This displays a new group form
 
+ * `POST /groups`
+
 ## `/groups/:id/edit`
 
 This displays a group form prefilled with 
+
+*`PUT /groups/:id`
 
 ## `/event/:id`
 
 This displays the details of a calendar event
 
+* `GET /events/:id`
+* `DELETE /events/:id
+
 ## `/event/new`
 
 This displays a new event form
 
+* `POST /events
+
 ## `/event/:id/edit`
 
+This displays a prefilled event form
+
+* `PUT /events/:id`
+
 ## `/chat`
+
+This displays the group chat room
